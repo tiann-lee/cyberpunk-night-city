@@ -1,0 +1,50 @@
+{
+  // Cyberpunk // Night City v3.4 — 曜石黑 #080B10 / 纯净深空蓝 #0B2034 / 电光黄 #E9FD38 / 全息青 #37E8F5 / 警示红 #FF427D
+  "id": "cyberpunk-night-city",
+  "label": "Cyberpunk // Night City",
+  "mode": "dark",
+  "seeds": {
+    "background": "#080B10",
+    "foreground": "#E4F2F7",
+    "primary": "#E9FD38",
+    "primaryForeground": "#080B10",
+    "codeForeground": "#E9FD38",
+    "sidebar": "#06111C",
+    "card": "#0B2034",
+    "homeGlow": "#37E8F538",
+    "border": "#37E8F547",
+    "cardBorder": "#37E8F599",
+    "link": "#37E8F5",
+    "success": "#3CF5B4",
+    "warning": "#E9FD38",
+    "error": "#FF427D",
+    "sidebarStrong": "#040C14",
+    "cardStrong": "#0F2A44",
+    "borderStrong": "#37E8F5A6",
+    "cardBorderStrong": "#E9FD38CC"
+  },
+  "syntax": {
+    "comment": "#7BA2BF",
+    "punctuation": "#9DB4C2",
+    "property": "#7FF3FA",
+    "deleted": "#FF427D",
+    "inserted": "#3CF5B4",
+    "tag": "#FF427D",
+    "constant": "#FF8FB3",
+    "number": "#FF8FB3",
+    "string": "#37E8F5",
+    "attrName": "#E9FD38",
+    "builtin": "#B5F7FF",
+    "operator": "#FF6E9A",
+    "variable": "#E4F2F7",
+    "attrValue": "#37E8F5",
+    "keyword": "#FF427D",
+    "function": "#E9FD38",
+    "className": "#F3FF8A",
+    "regex": "#FF9EC0"
+  },
+  "wallpapers": {
+    "home": { "src": "assets/home-night-city.svg", "rendering": "auto", "opacity": 1 },
+    "chat": { "src": "assets/chat-neon-skyline.svg", "rendering": "auto", "opacity": 0.90 }
+  }
+}
