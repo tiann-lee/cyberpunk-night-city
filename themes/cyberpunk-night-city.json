@@ -1,5 +1,5 @@
 {
-  // Cyberpunk // Night City v5.0 — 曜石黑 #080B10 / 纯净深空蓝 #0B2034 / 电光黄 #E9FD38 / 全息青 #37E8F5 / 警示红 #FF427D
+  // Cyberpunk // Night City v3.4 — 曜石黑 #080B10 / 纯净深空蓝 #0B2034 / 电光黄 #E9FD38 / 全息青 #37E8F5 / 警示红 #FF427D
   "id": "cyberpunk-night-city",
   "label": "Cyberpunk // Night City",
   "mode": "dark",
@@ -44,7 +44,6 @@
     "regex": "#FF9EC0"
   },
   "wallpapers": {
-    "home": { "src": "assets/home-night-city.svg", "rendering": "auto", "opacity": 1 },
-    "chat": { "src": "assets/chat-neon-skyline.svg", "rendering": "auto", "opacity": 1 }
+    "home": { "src": "assets/home-night-city.svg", "rendering": "auto", "opacity": 1 }
   }
 }
